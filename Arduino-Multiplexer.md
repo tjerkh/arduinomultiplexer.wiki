@@ -26,23 +26,18 @@ For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt
 |+5V|+5V||
 |TXD|RXD||
 |RXD|TXD||
-|GND|GND||
+|GND|GND||  
 
 ![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/ESP8266_print.png)
 ### Software
-De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.
-
-esptool.py --port /dev/ttyUSB0 read_flash 0x00000 0xFFFF backup-0x00000.bin
-esptool.py --port /dev/ttyUSB0 read_flash 0x10000 0x3FFFF backup-0x10000.bin
-
-
-32Mbit / 4Mbyte module
-On Linux using esptool.py this turns into the following for a 32mbit=4MByte flash chip, such as an esp-12 module typically has:
-curl -L https://github.com/jeelabs/esp-link/releases/download/v2.2.3/esp-link-v2.2.3.tgz | \
-    tar xzf -
-cd esp-link-v2.2.3
-esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash -fs 32m -ff 80m \
-    0x00000 boot_v1.5.bin 0x1000 user1.bin 0x3FE000 blank.bin
+De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.  
+`esptool.py --port /dev/ttyUSB0 read_flash 0x00000 0xFFFF backup-0x00000.bin   `
+`esptool.py --port /dev/ttyUSB0 read_flash 0x10000 0x3FFFF backup-0x10000.bin`
+#### 32Mbit / 4Mbyte module
+On Linux using esptool.py this turns into the following for a 32mbit=4MByte flash chip, such as an esp-12 module typically has:  
+`curl -L https://github.com/jeelabs/esp-link/releases/download/v2.2.3/esp-link-v2.2.3.tgz | tar xzf -  `  
+`cd esp-link-v2.2.3  `
+`esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash -fs 32m -ff 80m 0x00000 boot_v1.5.bin 0x1000 user1.bin 0x3FE000 blank.bin`  
 I use a high baud rate as shown above because I'm impatient, but that's not required.
 4Mbit / 512Kbyte module
 curl -L https://github.com/jeelabs/esp-link/releases/download/v2.2.3/esp-link-v2.2.3.tgz | \
