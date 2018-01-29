@@ -1,4 +1,7 @@
 # Shopping List
+* [ESP8266 Serial Wi-Fi Wireless Transceiver Module + Adapter Module for Arduino](http://www.dx.com/p/esp8266-serial-wi-fi-wireless-transceiver-module-adapter-module-for-arduino-blue-black-424780#.WIT1cLHMygQ)
+
+`asdsadasdasdas`
 
 Voeding
 Voor de voeding heb ik een simpele regelbare voeding op eBay gekocht.
