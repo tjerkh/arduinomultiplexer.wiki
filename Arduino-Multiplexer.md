@@ -29,7 +29,7 @@ For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt
 |GND|GND||  
 
 ![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/ESP8266_print.png)
-### Software
+## Software
 De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.  
 `esptool.py --port /dev/ttyUSB0 read_flash 0x00000 0xFFFF backup-0x00000.bin   `
 `esptool.py --port /dev/ttyUSB0 read_flash 0x10000 0x3FFFF backup-0x10000.bin`
@@ -93,6 +93,7 @@ The `-fs 4m -ff40m` options say 4Mbits and 40Mhz as opposed to 32Mbits at 80Mhz 
 > https://www.youtube.com/watch?v=lnP1NPB4zAE
 
 > esptool.py --port /dev/cu.SLAB_USBtoUART --baud 460800 write_flash -fs 4m -ff 40m 0x00000 boot_v1.5.bin 0x1000 user1.bin 0x7C000 esp_init_data_default.bin 0x7E000 blank.bin
+
 
 # GPS  
 To get GPS information I used a CRIUS NEO-6 V3.0 GPS NEO-6 Module.  
