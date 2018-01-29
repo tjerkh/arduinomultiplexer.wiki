@@ -1,13 +1,4 @@
-Shopping List	3
-Voeding	4
-WiFi	5
-Hardware	5
-Connecties met de Adapter Module	5
-Software	6
-GPS	9
-Hardware	9
-Software	10
-AIS	11Shopping List
+# Shopping List
 
 Voeding
 Voor de voeding heb ik een simpele regelbare voeding op eBay gekocht.
