@@ -17,8 +17,8 @@ Voor de voeding heb ik een simpele regelbare voeding op eBay gekocht.
 Deze heb ik afgesteld op 9Volt en aangesloten op de Vin van de Arduino.
 > VIN (sometimes labelled "9V"). The input voltage to the Arduino board when it's using an external power source (as opposed to 5 volts from the USB connection or other regulated power source). You can supply voltage through this pin, or, if supplying voltage via the power jack, access it through this pin. Note that different boards accept different input voltages ranges, please see the documentation for your board.
 # WiFi
-
-Hardware
+## Hardware
+![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/ESP8226.png)
 For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt power supply from the Arduino can’t provide enough power to power the ESP8266 module. Fortunately this module came with an Adapter Module which made it possible to connect to the 5Volts power supply of the Arduino.
 
 
