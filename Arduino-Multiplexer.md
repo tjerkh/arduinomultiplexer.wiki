@@ -7,6 +7,8 @@
 |[CRIUS NEO-6 V3.0 GPS NEO-6 Module](http://www.dx.com/p/crius-neo-6-v3-0-gps-neo-6-module-for-apm-mwc-pirot-rabbit-flight-controller-266784#.WIT3HbHMygQ)|€18,69|
 |[LM2596S Step Down Module Buck Converter Power Module DC-DC Voltage Regulator](https://www.ebay.nl)|€1,24|
 |Adruino Mega|€15|
+|[5Pcs RS232 To TTL MAX3232 Converter Adaptor Module Serial Port Mini Board](https://www.ebay.nl)|€1|
+|[10pcs Mini 8 Pin DIN Jack Circular PCB Mount Female Connector](https://www.ebay.nl)|€2,83|
 
 * 
 
