@@ -21,6 +21,8 @@ Deze heb ik afgesteld op 9Volt en aangesloten op de Vin van de Arduino.
 ![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/ESP8266.png)
 For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt power supply from the Arduino can’t provide enough power to power the ESP8266 module. Fortunately this module came with an Adapter Module which made it possible to connect to the 5Volts power supply of the Arduino.
 ### Connecties met de Adapter ModuleSoftware
+|ESP8266||
+| ------------- | ------------- |
 ![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/ESP8266_print.png)
 De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.
 
