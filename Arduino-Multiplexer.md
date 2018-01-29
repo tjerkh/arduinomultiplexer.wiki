@@ -23,7 +23,7 @@ For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt
 ### Connecties met de Adapter ModuleSoftware
 |ESP8266|Arduino Mega|pin|
 | ------------- | ------------- | ------------- |
-|+5V|
+|+5V|+5V||
 ![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/ESP8266_print.png)
 De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.
 
