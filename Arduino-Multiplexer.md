@@ -94,10 +94,11 @@ The `-fs 4m -ff40m` options say 4Mbits and 40Mhz as opposed to 32Mbits at 80Mhz 
 
 > esptool.py --port /dev/cu.SLAB_USBtoUART --baud 460800 write_flash -fs 4m -ff 40m 0x00000 boot_v1.5.bin 0x1000 user1.bin 0x7C000 esp_init_data_default.bin 0x7E000 blank.bin
 
-# GPS
-To get GPS information I used a CRIUS NEO-6 V3.0 GPS NEO-6 Module. 
-Hardware
-The CRIUS NEO Serial is 3Volts and the Arduino Mega is Serial is 5Volts it seems possible to connect the CRIUS NEO directly to the Arduino Mega. The 3Volts seems to be enough for the Arduino. Be aware though	when sending data from the Arduino to the CRIUS NEO this might damage the CRIUS NEO. Using a voltage level adapter is recommended
+# GPS  
+To get GPS information I used a CRIUS NEO-6 V3.0 GPS NEO-6 Module.  
+![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/LM2596S.png)  
+## Hardware
+The CRIUS NEO Serial is 3Volts and the Arduino Mega is Serial is 5Volts it seems possible to connect the CRIUS NEO directly to the Arduino Mega. The 3Volts seems to be enough for the Arduino. Be aware though when sending data from the Arduino to the CRIUS NEO this might damage the CRIUS NEO. Using a voltage level adapter is recommended.  
 
 
 
