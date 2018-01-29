@@ -2,7 +2,7 @@
 
 | |Price|
 | ------------- | ------------- |
-| [ESP8266 Serial Wi-Fi Wireless Transceiver Module + Adapter Module for Arduino](http://www.dx.com/p/esp8266-serial-wi-fi-wireless-transceiver-module-adapter-module-for-arduino-blue-black-424780#.WIT1cLHMygQ)  | Content Cell  |
+|[ESP8266 Serial Wi-Fi Wireless Transceiver Module + Adapter Module for Arduino](http://www.dx.com/p/esp8266-serial-wi-fi-wireless-transceiver-module-adapter-module-for-arduino-blue-black-424780#.WIT1cLHMygQ)|€5|
 | Content Cell  | Content Cell  |
 
 * 
