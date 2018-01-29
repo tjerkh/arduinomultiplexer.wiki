@@ -1,11 +1,4 @@
-
-Arduino Multiplexer
-Build an NMEA Multiplexer with the Arduino Mega
-
-
-
-Tjerk Houthuysen
-1st EditionShopping List	3
+Shopping List	3
 Voeding	4
 WiFi	5
 Hardware	5
