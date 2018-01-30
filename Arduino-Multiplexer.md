@@ -131,7 +131,7 @@ Om de marifoon van GPS informatie te voorzien wordt deze ook aangesloten d.m.v e
 
 
 
-
+# Wind
 als er nu 9,5 kts TWS is, en een TWA van 65 graden,
 zit je tussen de 8 en 10 kts TWS, en wel op 1,5 boven de ondergrens van 8 en 0,5 onder de bovengrens van 10 kts. Dus op 75% van het verschil in snelheid tussen 8 en 10 kts.
 Voor de TWA geldt iets soortgelijks: boven de 60, onder de 75, en wel op 33% van het verschil tussen die twee.
