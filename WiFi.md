@@ -1,2 +1,2 @@
 # Hardware
-[[/images/LM2596S.png]]
+[[/images/ESP8266.png]]
