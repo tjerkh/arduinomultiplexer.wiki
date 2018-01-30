@@ -108,7 +108,7 @@ Onderstaand een voorbeeld hoe de gps data in de Serial Monitor te tonen:
   
  void setup() {    
     // put your setup code here, to run once:    
-    `debug.begin(9600);  `  
+    debug.begin(9600);  `  
     `gps.begin(9600);  `  
   `}  `  
   
