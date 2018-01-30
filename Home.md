@@ -1,1 +1,1 @@
-[[Link Text|Shopping List]]
+* [[Shopping List|Shopping List]]
