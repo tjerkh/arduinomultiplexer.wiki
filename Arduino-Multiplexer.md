@@ -121,18 +121,9 @@ void loop() {
   }  
 }  
 ```
-# AIS
-Ik heb een Nasa AIS ontvanger (puur als gadget). Hier zit een RS232 aansluiting op, daarom heb ik er een RS232 To TTL MAX3232 Converter tussen gezet.
-
-
-
-
-
-
-
-
-
-Marifoon
+# AIS  
+Ik heb een Nasa AIS ontvanger (puur als gadget). Hier zit een RS232 aansluiting op, daarom heb ik er een RS232 To TTL MAX3232 Converter tussen gezet.  
+# Marifoon  
 Om de marifoon van GPS informatie te voorzien wordt deze ook aangesloten d.m.v een RS232 To TTL MAX3232 Converter
 Pin 4 Yellow NMEA IN(+) (from GPS)
 Pin 5 Green NMEA IN(-) (from GPS)
