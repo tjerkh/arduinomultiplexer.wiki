@@ -1,3 +1,4 @@
+[[/images/LM2596S.png|ALT TEXT]]
 
 # Voeding
 ![](https://github.com/tjerkh/arduinomultiplexer/blob/master/images/LM2596S.png)
