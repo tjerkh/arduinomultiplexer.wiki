@@ -116,7 +116,7 @@ Onderstaand een voorbeeld hoe de gps data in de Serial Monitor te tonen:
 #define debug Serial    // use Serial for debug    
 #define gps   Serial2   // use Serial2 to talk to gps   
   
- void setup() {  `  
+ void setup() {    
     `// put your setup code here, to run once:  `  
     `debug.begin(9600);  `  
     `gps.begin(9600);  `  
