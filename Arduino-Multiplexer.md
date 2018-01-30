@@ -104,8 +104,8 @@ The CRIUS NEO Serial is 3Volts and the Arduino Mega is Serial is 5Volts it seems
 De standaard Baudrate van de CRIUS NEO staat ingesteld op 9600 baud.
 
 Onderstaand een voorbeeld hoe de gps data in de Serial Monitor te tonen:  
-`#define debug Serial    // use Serial for debug  `
-`#define gps   Serial2   // use Serial2 to talk to gps  `
+`#define debug Serial    // use Serial for debug  `  
+`#define gps   Serial2   // use Serial2 to talk to gps  `  
   
 `void setup() {  `
   `// put your setup code here, to run once:  `
