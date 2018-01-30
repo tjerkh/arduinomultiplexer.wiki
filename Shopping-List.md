@@ -1,1 +1,9 @@
-x
+| |Price|
+| ------------- | ------------- |
+|[ESP8266 Serial Wi-Fi Wireless Transceiver Module + Adapter Module for Arduino](http://www.dx.com/p/esp8266-serial-wi-fi-wireless-transceiver-module-adapter-module-for-arduino-blue-black-424780#.WIT1cLHMygQ)|€5|
+|[CP2102 USB to TTL Serial Adapter Module for Lilypad / Arduino Pro Mini](http://www.dx.com/p/cp2102-usb-to-ttl-serial-adapter-module-for-lilypad-arduino-pro-mini-443779#.WIT2abHMygQ)|€3|
+|[CRIUS NEO-6 V3.0 GPS NEO-6 Module](http://www.dx.com/p/crius-neo-6-v3-0-gps-neo-6-module-for-apm-mwc-pirot-rabbit-flight-controller-266784#.WIT3HbHMygQ)|€18,69|
+|[LM2596S Step Down Module Buck Converter Power Module DC-DC Voltage Regulator](https://www.ebay.nl)|€1,24|
+|Adruino Mega|€15|
+|[5Pcs RS232 To TTL MAX3232 Converter Adaptor Module Serial Port Mini Board](https://www.ebay.nl)|€1|
+|[10pcs Mini 8 Pin DIN Jack Circular PCB Mount Female Connector](https://www.ebay.nl)|€2,83|
