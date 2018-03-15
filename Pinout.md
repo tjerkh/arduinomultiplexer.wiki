@@ -12,7 +12,7 @@
 |9|GPS Led Read|
 |10|SoftwareSerial (AIS)|
 |11|SoftwareSerial (AIS)|
-||WND Led Read|
+|12|WND Led Read|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
