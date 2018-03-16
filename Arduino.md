@@ -19,7 +19,8 @@
 |24|AIS Led Read|
 |26|GPS Led Read|
 |28|WND Led Read|
-|31|ESP Led Write|
+|31|MAR Led Write|
+|33|ESP Led Write|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
