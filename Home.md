@@ -3,5 +3,4 @@
 * [[Voeding|Voeding]]
 * [[Wifi|Wifi]]
 * [[GPS|GPS]]
-* [[AIS|AIS]]
 * [[Micro SD Storage Expansion Board|Micro SD Storage Expansion Board]]
