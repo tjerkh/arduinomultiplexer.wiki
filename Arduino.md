@@ -3,7 +3,6 @@
 | ------------ | ------------ |
 |0|Serial (debug)|
 |1|Serial (debug)|
-|3|ESP Led Write|
 |4|Chip Select (SD Card)|
 |5|AIS Led Write|
 |6|GPS Led Write|
@@ -21,6 +20,7 @@
 |18|Serial1 (ESP8266)|
 |19|Serial1 (ESP8266)|
 |22|Debug Button|
+|23|ESP Led Write|
 ||Log Led Write|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
