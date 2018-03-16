@@ -14,6 +14,7 @@
 |10|SoftwareSerial (AIS)|
 |11|SoftwareSerial (AIS)|
 |12|WND Led Read|
+|13|Marifoon Led Write|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
