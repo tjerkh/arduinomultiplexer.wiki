@@ -21,6 +21,7 @@
 |17|Serial2 (GPS)|
 |18|Serial1 (ESP8266)|
 |19|Serial1 (ESP8266)|
+|22|Log Led Write|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
