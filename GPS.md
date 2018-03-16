@@ -1,6 +1,6 @@
 To get GPS information I used a CRIUS NEO-6 V3.0 GPS NEO-6 Module.  
 [[/images/GPS.png]] 
-## Hardware
+# Hardware
 The CRIUS NEO Serial is 3Volts and the Arduino Mega is Serial is 5Volts it seems possible to connect the CRIUS NEO directly to the Arduino Mega. The 3Volts seems to be enough for the Arduino. Be aware though when sending data from the Arduino to the CRIUS NEO this might damage the CRIUS NEO. Using a voltage level adapter is recommended.  
 
 |ESP8266|Arduino Mega|pin|
