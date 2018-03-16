@@ -19,6 +19,8 @@
 |15|Serial3 (wind)|
 |16|Serial2 (GPS)|
 |17|Serial2 (GPS)|
+|18|Serial1 (ESP8266)|
+|19|Serial1 (ESP8266)|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
