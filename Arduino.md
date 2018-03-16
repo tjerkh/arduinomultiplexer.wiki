@@ -1,3 +1,4 @@
+# Pinout
 |Pin|Usage|
 | ------------ | ------------ |
 |0|Serial (debug)|
