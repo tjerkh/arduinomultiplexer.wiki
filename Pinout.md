@@ -19,3 +19,4 @@
 |48|AltSoftSerial Receive Marifoon |
 |50|MISO (SD Card)|
 |51|MOSI (SD Card)|
+|52|SCK (SD Card)|
