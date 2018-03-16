@@ -9,7 +9,7 @@ For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt
 |RXD|TXD||
 |GND|GND||  
 
-![](/images/ESP8266_print.png)
+[[/images/ESP8266_print.png]]
 ## Software
 De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.  
 `esptool.py --port /dev/ttyUSB0 read_flash 0x00000 0xFFFF backup-0x00000.bin   `
