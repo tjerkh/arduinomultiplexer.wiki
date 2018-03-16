@@ -17,11 +17,9 @@
 |22|Debug Button|
 |23|Log Led Write|
 |24|AIS Led Read|
-|25|AIS Led Write|
 |26|GPS Led Read|
-|27|GPS Led Write|
-|29|ESP Led Write|
-|31|WND Led Write|
+|28|WND Led Read|
+|31|ESP Led Write|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
