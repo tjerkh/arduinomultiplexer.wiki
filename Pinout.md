@@ -17,3 +17,4 @@
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
 |48|AltSoftSerial Receive Marifoon |
+|51|MOSI (SD Card)|
