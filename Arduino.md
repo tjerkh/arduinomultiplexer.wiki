@@ -18,10 +18,10 @@
 |23|Log Led Write|
 |24|AIS Led Read|
 |25|AIS Led Write|
-|27|ESP Led Write|
-|29|GPS Led Write|
+|26|GPS Led Read|
+|27|GPS Led Write|
+|29|ESP Led Write|
 |31|WND Led Write|
-|32|GPS Led Read|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
