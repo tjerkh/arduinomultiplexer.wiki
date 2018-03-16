@@ -1,5 +1,6 @@
 * [[Shopping List|Shopping List]]
 * [[Arduino|Arduino]]
+* [[GPS|GPS]]
 * [[Voeding|Voeding]]
 * [[Wifi|Wifi]]
 * [[Micro SD Storage Expansion Board|Micro SD Storage Expansion Board]]
