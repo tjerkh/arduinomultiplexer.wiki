@@ -16,7 +16,7 @@
 |12|WND Led Read|
 |13|Marifoon Led Write|
 |14|Serial3 (wind)|
-|15|Serial3 (dwind)|
+|15|Serial3 (wind)|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
