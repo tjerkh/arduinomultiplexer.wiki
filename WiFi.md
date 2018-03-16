@@ -7,7 +7,8 @@ For the WiFi I used an ESP8266 module. This module operates on 3Volts. The 3Volt
 |+5V|+5V||
 |TXD|RXD||
 |RXD|TXD||
-|GND|GND||  
+|GND|GND||
+
 [[/images/ESP8266_print.png]]
 ## Software
 De ESP8266 is met behulp van AT commandos te configureren, echter kwam ik ook de esp-link software (https://github.com/jeelabs/esp-link) tegen wat direct zou moeten doen wat ik wil.  
