@@ -17,6 +17,8 @@
 |13|Marifoon Led Write|
 |14|Serial3 (wind)|
 |15|Serial3 (wind)|
+|16|Serial2 (GPS)|
+|17|Serial2 (GPS)|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
