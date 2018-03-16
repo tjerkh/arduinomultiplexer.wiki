@@ -4,11 +4,6 @@
 |0|Serial (debug)|
 |1|Serial (debug)|
 |4|Chip Select (SD Card)|
-|5|AIS Led Write|
-|6|GPS Led Write|
-|7|WND Led Write|
-|8|AIS Led Read|
-|9|GPS Led Read|
 |10|SoftwareSerial (AIS)|
 |11|SoftwareSerial (AIS)|
 |12|WND Led Read|
@@ -20,8 +15,13 @@
 |18|Serial1 (ESP8266)|
 |19|Serial1 (ESP8266)|
 |22|Debug Button|
-|23|ESP Led Write|
-||Log Led Write|
+|23|Log Led Write|
+|24|AIS Led Read|
+|25|AIS Led Write|
+|27|ESP Led Write|
+|29|GPS Led Write|
+|31|WND Led Write|
+|32|GPS Led Read|
 |44|AltSoftSerial Unusable|
 |45|AltSoftSerial Unusable|
 |46|AltSoftSerial Transmit Marifoon|
