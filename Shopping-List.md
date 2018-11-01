@@ -15,3 +15,4 @@
 |[10pcs Mini 8 Pin DIN Jack Circular PCB Mount Female Connector](https://www.ebay.com)|€1,03|
 |[Leds](https://nl.aliexpress.com/item/5pcs-3mm-5v-Pre-Wired-water-clear-round-LED-Bezel-Holder-Light-Lamp-red-yellow-blue/32812021281.html?spm=a2g0s.9042311.0.0.1ec64c4dh0JXlq)|€2,36|
 |[(10 stks/partij) RS232 Parallelle Seriële Poort DB9 9 Pin D Sub Male Solder Connector DB9 Socket Plug COM Adapter](https://nl.aliexpress.com/item/10pcs-lot-RS232-Parallel-Serial-Port-DB9-9-Pin-D-Sub-Male-Solder-Connector-DB9/32704947646.html?spm=a2g0s.9042311.0.0.1ec64c4dtCspFl)|€2,07|
+|[(Wire White 2m](https://nl.aliexpress.com/item/Vertind-koper-24AWG-elektrische-draad-UL1007-PVC-ge-soleerde-draad-Elektrische-kabel-Elektrische-en-elektronische-apparatuur/32847271654.html?spm=a2g0s.9042311.0.0.1ec64c4dKHZbY5)|€0,60|
