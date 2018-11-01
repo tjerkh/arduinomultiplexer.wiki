@@ -8,3 +8,4 @@
 |[5Pcs RS232 To TTL MAX3232 Converter Adaptor Module Serial Port Mini Board](https://www.ebay.nl)|€1|
 |[10pcs Mini 8 Pin DIN Jack Circular PCB Mount Female Connector](https://www.ebay.nl)|€2,83|
 |[Micro SD Storage Expansion Board](https://nl.aliexpress.com/item/1PCS-Micro-SD-Storage-Expansion-Board-Mciro-SD-TF-Card-Memory-Shield-Module-SPI-For-Arduino/32519307653.html?spm=a2g0s.9042311.0.0.v9VDK6)|€0,79|
+|[On/Off Switch](https://nl.aliexpress.com/item/Automobile-circuit-round-ship-type-switch-button-switch-horn-day-light-switch-switch-switch-household-appliance/32828760483.html?spm=a2g0s.9042311.0.0.1ec64c4dh0JXlq)|€0,46|
