@@ -28,3 +28,13 @@
 |50|MISO (SD Card)|
 |51|MOSI (SD Card)|
 |52|SCK (SD Card)|
+
+## ISCP
+|Pin|Usage|
+| ------------ | ------------ |
+|1|MISO (SD Card)|
+|2|Vcc (SD Card)|
+|3|SCK (SD Card)|
+|4|MOSI (SD Card)|
+|4||
+|5|GND (SD Card)|
