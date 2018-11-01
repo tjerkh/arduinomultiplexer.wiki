@@ -13,3 +13,4 @@
 |[Casing](https://www.aliexpress.com)|€8,45|
 |[DIN Female Jack Cable Connector adapter 5 Pin plug panel mount solder type](https://www.ebay.com)|€0,87|
 |[10pcs Mini 8 Pin DIN Jack Circular PCB Mount Female Connector](https://www.ebay.com)|€1,03|
+|[Leds](https://nl.aliexpress.com/item/5pcs-3mm-5v-Pre-Wired-water-clear-round-LED-Bezel-Holder-Light-Lamp-red-yellow-blue/32812021281.html?spm=a2g0s.9042311.0.0.1ec64c4dh0JXlq)|€2,36|
