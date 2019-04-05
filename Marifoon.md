@@ -2,4 +2,4 @@ Om de marifoon van GPS informatie te voorzien wordt deze ook aangesloten d.m.v e
 * Pin 4 Yellow NMEA IN(+) (from GPS)
 * Pin 5 Green NMEA IN(-) (from GPS)
 
-[[/images/daisy10_rs422wiring.jpg]] 
+[[/images/daisy10_rs422wiring.png]] 
